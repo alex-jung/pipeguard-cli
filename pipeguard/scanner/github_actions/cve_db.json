@@ -160,5 +160,14 @@
       "all_tags"
     ],
     "advisory_url": "https://www.cve.org/CVERecord?id=CVE-2026-82856"
+  },
+  {
+    "action": "PENDING_REVIEW",
+    "cve_id": "CVE-2026-137964",
+    "description": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which interpolates the pull request title directly into a shell run block. Attackers can submit a pull request against a release branch with shell metacharacters in its title that, once merged, executes commands with a cross-repository GITHUB_TOKEN, enabling unauthorized merges into enterprise repositories.",
+    "affected_refs": [
+      "all_tags"
+    ],
+    "advisory_url": "https://www.cve.org/CVERecord?id=CVE-2026-137964"
   }
 ]
