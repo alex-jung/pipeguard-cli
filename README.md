@@ -178,7 +178,7 @@ PipeGuard ships with a built-in offline CVE database — no API key, no network 
 
 <!-- cve-updated-start -->
 > [!NOTE]
-> Last updated: 2026-12-22
+> Last updated: 2026-12-23
 <!-- cve-updated-end -->
 
 <!-- cve-table-start -->
